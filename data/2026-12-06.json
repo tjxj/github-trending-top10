@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06 09:10:53 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "Unknown",
+      "totalStars": 134835,
+      "todayStars": 1600,
+      "forks": 14832,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
+      "url": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "totalStars": 340505,
+      "todayStars": 1125,
+      "forks": 28892,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 3,
+      "repo": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "totalStars": 18229,
+      "todayStars": 964,
+      "forks": 1339,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "rank": 4,
+      "repo": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "totalStars": 52017,
+      "todayStars": 804,
+      "forks": 6025,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "rank": 5,
+      "repo": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "totalStars": 31977,
+      "todayStars": 499,
+      "forks": 2723,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "rank": 6,
+      "repo": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "totalStars": 77293,
+      "todayStars": 397,
+      "forks": 12092,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20476625?s=40&v=4",
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    {
+      "rank": 7,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "totalStars": 60989,
+      "todayStars": 345,
+      "forks": 5042,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "rank": 8,
+      "repo": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "totalStars": 91315,
+      "todayStars": 307,
+      "forks": 39661,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "rank": 9,
+      "repo": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "totalStars": 21900,
+      "todayStars": 274,
+      "forks": 2758,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "rank": 10,
+      "repo": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "totalStars": 81227,
+      "todayStars": 181,
+      "forks": 7676,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
+      "url": "https://github.com/unslothai/unsloth"
+    }
+  ],
+  "languages": [
+    "C++",
+    "Python",
+    "Shell",
+    "TypeScript"
+  ]
+}
