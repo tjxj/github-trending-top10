@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07 09:13:01 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "totalStars": 7326,
+      "todayStars": 2723,
+      "forks": 641,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/173111614?s=40&v=4",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "rank": 2,
+      "repo": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "totalStars": 53903,
+      "todayStars": 1170,
+      "forks": 6210,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "rank": 3,
+      "repo": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "totalStars": 19325,
+      "todayStars": 1056,
+      "forks": 1427,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "rank": 4,
+      "repo": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "totalStars": 32597,
+      "todayStars": 702,
+      "forks": 2794,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "rank": 5,
+      "repo": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "totalStars": 81675,
+      "todayStars": 476,
+      "forks": 7730,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "rank": 6,
+      "repo": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "totalStars": 21376,
+      "todayStars": 427,
+      "forks": 3127,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "rank": 7,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "totalStars": 61350,
+      "todayStars": 405,
+      "forks": 5094,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "rank": 8,
+      "repo": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "totalStars": 3586,
+      "todayStars": 357,
+      "forks": 7462,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61235555?s=40&v=4",
+      "url": "https://github.com/ArnasDon/wacrm"
+    },
+    {
+      "rank": 9,
+      "repo": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "totalStars": 24761,
+      "todayStars": 306,
+      "forks": 2425,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "rank": 10,
+      "repo": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "totalStars": 3420,
+      "todayStars": 304,
+      "forks": 620,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
+      "url": "https://github.com/jesdga95/basalt"
+    }
+  ],
+  "languages": [
+    "C++",
+    "Python",
+    "TypeScript"
+  ]
+}
