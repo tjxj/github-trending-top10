@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09 09:11:31 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "totalStars": 10042,
+      "todayStars": 1709,
+      "forks": 971,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/173111614?s=40&v=4",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "rank": 2,
+      "repo": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "totalStars": 13108,
+      "todayStars": 1409,
+      "forks": 1099,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "rank": 3,
+      "repo": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "totalStars": 21557,
+      "todayStars": 1187,
+      "forks": 1691,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "rank": 4,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "totalStars": 9222,
+      "todayStars": 714,
+      "forks": 1829,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "rank": 5,
+      "repo": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "totalStars": 4610,
+      "todayStars": 618,
+      "forks": 922,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
+      "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+      "rank": 6,
+      "repo": "jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "totalStars": 32776,
+      "todayStars": 575,
+      "forks": 3296,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30525741?s=40&v=4",
+      "url": "https://github.com/jackwener/OpenCLI"
+    },
+    {
+      "rank": 7,
+      "repo": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "totalStars": 82547,
+      "todayStars": 465,
+      "forks": 7946,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "rank": 8,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "totalStars": 62253,
+      "todayStars": 398,
+      "forks": 5252,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "rank": 9,
+      "repo": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "totalStars": 22185,
+      "todayStars": 247,
+      "forks": 3282,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "rank": 10,
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "language": "Python",
+      "totalStars": 82401,
+      "todayStars": 219,
+      "forks": 14893,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48523873?s=40&v=4",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+    }
+  ],
+  "languages": [
+    "C++",
+    "JavaScript",
+    "Python",
+    "Rust",
+    "TypeScript"
+  ]
+}
