@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18 09:10:48 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "totalStars": 19194,
+      "todayStars": 1419,
+      "forks": 3252,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "totalStars": 350862,
+      "todayStars": 1347,
+      "forks": 29745,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 3,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "totalStars": 72522,
+      "todayStars": 1265,
+      "forks": 7100,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "rank": 4,
+      "repo": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "totalStars": 11258,
+      "todayStars": 1248,
+      "forks": 1341,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
+      "url": "https://github.com/openai/plugins"
+    },
+    {
+      "rank": 5,
+      "repo": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "totalStars": 3065,
+      "todayStars": 670,
+      "forks": 326,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30751516?s=40&v=4",
+      "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+      "rank": 6,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "totalStars": 339794,
+      "todayStars": 571,
+      "forks": 30257,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "rank": 7,
+      "repo": "Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "totalStars": 2156,
+      "todayStars": 386,
+      "forks": 150,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "rank": 8,
+      "repo": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "totalStars": 40975,
+      "todayStars": 385,
+      "forks": 2250,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7063188?s=40&v=4",
+      "url": "https://github.com/gofiber/fiber"
+    },
+    {
+      "rank": 9,
+      "repo": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "totalStars": 40813,
+      "todayStars": 369,
+      "forks": 1081,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2253692?s=40&v=4",
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "rank": 10,
+      "repo": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "totalStars": 5963,
+      "todayStars": 265,
+      "forks": 642,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    }
+  ],
+  "languages": [
+    "C#",
+    "Go",
+    "HTML",
+    "JavaScript",
+    "Python",
+    "Rust",
+    "Shell"
+  ]
+}
