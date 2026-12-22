@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22 09:12:23 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "totalStars": 8873,
+      "todayStars": 1926,
+      "forks": 574,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "totalStars": 6677,
+      "todayStars": 1839,
+      "forks": 589,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "rank": 3,
+      "repo": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "totalStars": 133175,
+      "todayStars": 1640,
+      "forks": 14970,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4178343?s=40&v=4",
+      "url": "https://github.com/debpalash/VoiceStudio"
+    },
+    {
+      "rank": 4,
+      "repo": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "totalStars": 4102,
+      "todayStars": 1134,
+      "forks": 669,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5569219?s=40&v=4",
+      "url": "https://github.com/openhackai/OpenHack"
+    },
+    {
+      "rank": 5,
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "totalStars": 12548,
+      "todayStars": 793,
+      "forks": 969,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "rank": 6,
+      "repo": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "totalStars": 11903,
+      "todayStars": 678,
+      "forks": 1823,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121934?s=40&v=4",
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+      "rank": 7,
+      "repo": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "totalStars": 326325,
+      "todayStars": 616,
+      "forks": 47660,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/124439313?s=40&v=4",
+      "url": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "rank": 8,
+      "repo": "MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "totalStars": 12464,
+      "todayStars": 505,
+      "forks": 1356,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1065452?s=40&v=4",
+      "url": "https://github.com/MengTo/Skills"
+    },
+    {
+      "rank": 9,
+      "repo": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "totalStars": 1199,
+      "todayStars": 471,
+      "forks": 364,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48400442?s=40&v=4",
+      "url": "https://github.com/HiveForensics-AI/knolo-core"
+    },
+    {
+      "rank": 10,
+      "repo": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "totalStars": 23439,
+      "todayStars": 442,
+      "forks": 2758,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
+      "url": "https://github.com/1jehuang/jcode"
+    }
+  ],
+  "languages": [
+    "HTML",
+    "JavaScript",
+    "Python",
+    "Rust",
+    "TypeScript"
+  ]
+}
