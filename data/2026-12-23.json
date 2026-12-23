@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23 09:11:03 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "totalStars": 8800,
+      "todayStars": 2518,
+      "forks": 778,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/75244191?s=40&v=4",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "totalStars": 8223,
+      "todayStars": 2312,
+      "forks": 737,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "rank": 3,
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "totalStars": 10455,
+      "todayStars": 1949,
+      "forks": 646,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "rank": 4,
+      "repo": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "totalStars": 5014,
+      "todayStars": 1089,
+      "forks": 782,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5569219?s=40&v=4",
+      "url": "https://github.com/openhackai/OpenHack"
+    },
+    {
+      "rank": 5,
+      "repo": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "totalStars": 12530,
+      "todayStars": 1025,
+      "forks": 1877,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121934?s=40&v=4",
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+      "rank": 6,
+      "repo": "MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "totalStars": 13167,
+      "todayStars": 920,
+      "forks": 1398,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1065452?s=40&v=4",
+      "url": "https://github.com/MengTo/Skills"
+    },
+    {
+      "rank": 7,
+      "repo": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "totalStars": 42425,
+      "todayStars": 838,
+      "forks": 6750,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
+      "url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    {
+      "rank": 8,
+      "repo": "sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "totalStars": 54200,
+      "todayStars": 828,
+      "forks": 7774,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "rank": 9,
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "totalStars": 13270,
+      "todayStars": 802,
+      "forks": 1005,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "rank": 10,
+      "repo": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "totalStars": 12137,
+      "todayStars": 568,
+      "forks": 1292,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5056899?s=40&v=4",
+      "url": "https://github.com/deepseek-ai/3FS"
+    }
+  ],
+  "languages": [
+    "C++",
+    "HTML",
+    "Python",
+    "Rust",
+    "TypeScript"
+  ]
+}
