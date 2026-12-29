@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29 09:14:24 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "totalStars": 128660,
+      "todayStars": 2232,
+      "forks": 11603,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/73925474?s=40&v=4",
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "rank": 2,
+      "repo": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "totalStars": 22670,
+      "todayStars": 1853,
+      "forks": 2962,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72613958?s=40&v=4",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "rank": 3,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "totalStars": 28295,
+      "todayStars": 1546,
+      "forks": 4973,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "rank": 4,
+      "repo": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "totalStars": 10798,
+      "todayStars": 1492,
+      "forks": 928,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "rank": 5,
+      "repo": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "totalStars": 88348,
+      "todayStars": 1071,
+      "forks": 7164,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11393164?s=40&v=4",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "rank": 6,
+      "repo": "lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "totalStars": 2616,
+      "todayStars": 920,
+      "forks": 400,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52013198?s=40&v=4",
+      "url": "https://github.com/lusor-ai/lusor"
+    },
+    {
+      "rank": 7,
+      "repo": "sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "totalStars": 8946,
+      "todayStars": 910,
+      "forks": 1201,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+      "url": "https://github.com/sergebulaev/linkedin-skills"
+    },
+    {
+      "rank": 8,
+      "repo": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "totalStars": 3576,
+      "todayStars": 841,
+      "forks": 1592,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11659178?s=40&v=4",
+      "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "rank": 9,
+      "repo": "NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "totalStars": 8702,
+      "todayStars": 680,
+      "forks": 868,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97630937?s=40&v=4",
+      "url": "https://github.com/NVIDIA/warp"
+    },
+    {
+      "rank": 10,
+      "repo": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "totalStars": 16548,
+      "todayStars": 605,
+      "forks": 2798,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4030234?s=40&v=4",
+      "url": "https://github.com/google/or-tools"
+    }
+  ],
+  "languages": [
+    "C++",
+    "Python",
+    "Rust",
+    "TypeScript"
+  ]
+}
