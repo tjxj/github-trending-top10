@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31 09:11:14 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "totalStars": 32702,
+      "todayStars": 2574,
+      "forks": 3456,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "totalStars": 14790,
+      "todayStars": 2326,
+      "forks": 1190,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "rank": 3,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "totalStars": 32118,
+      "todayStars": 2052,
+      "forks": 5652,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "rank": 4,
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "totalStars": 362406,
+      "todayStars": 1689,
+      "forks": 30644,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 5,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "totalStars": 5902,
+      "todayStars": 1170,
+      "forks": 456,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93106514?s=40&v=4",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    {
+      "rank": 6,
+      "repo": "togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "language": "Unknown",
+      "totalStars": 32972,
+      "todayStars": 1164,
+      "forks": 6815,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/222877182?s=40&v=4",
+      "url": "https://github.com/togg53192-cmd/jailbreaks"
+    },
+    {
+      "rank": 7,
+      "repo": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "totalStars": 134024,
+      "todayStars": 1065,
+      "forks": 8205,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43004?s=40&v=4",
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "rank": 8,
+      "repo": "thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "language": "HTML",
+      "totalStars": 5779,
+      "todayStars": 1024,
+      "forks": 2335,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11659178?s=40&v=4",
+      "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "rank": 9,
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "totalStars": 278233,
+      "todayStars": 776,
+      "forks": 63954,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "rank": 10,
+      "repo": "infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "totalStars": 97222,
+      "todayStars": 635,
+      "forks": 11916,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8089971?s=40&v=4",
+      "url": "https://github.com/infiniflow/ragflow"
+    }
+  ],
+  "languages": [
+    "Go",
+    "HTML",
+    "Python",
+    "Rust",
+    "Shell",
+    "TypeScript"
+  ]
+}
