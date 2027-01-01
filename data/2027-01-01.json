@@ -1,0 +1,122 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01 09:11:08 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "totalStars": 7793,
+      "todayStars": 1774,
+      "forks": 556,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93106514?s=40&v=4",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "totalStars": 363609,
+      "todayStars": 1489,
+      "forks": 30743,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 3,
+      "repo": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "totalStars": 15959,
+      "todayStars": 1260,
+      "forks": 1293,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "rank": 4,
+      "repo": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "totalStars": 227381,
+      "todayStars": 1189,
+      "forks": 11855,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66118807?s=40&v=4",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "rank": 5,
+      "repo": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "totalStars": 90591,
+      "todayStars": 968,
+      "forks": 7270,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11393164?s=40&v=4",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "rank": 6,
+      "repo": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "totalStars": 88294,
+      "todayStars": 376,
+      "forks": 12646,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/219644?s=40&v=4",
+      "url": "https://github.com/bytedance/deer-flow"
+    },
+    {
+      "rank": 7,
+      "repo": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "totalStars": 9584,
+      "todayStars": 318,
+      "forks": 687,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
+      "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+      "rank": 8,
+      "repo": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "totalStars": 28049,
+      "todayStars": 213,
+      "forks": 2208,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28106858?s=40&v=4",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "rank": 9,
+      "repo": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "totalStars": 56008,
+      "todayStars": 207,
+      "forks": 6612,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/178829317?s=40&v=4",
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "rank": 10,
+      "repo": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "totalStars": 42949,
+      "todayStars": 152,
+      "forks": 3575,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31013580?s=40&v=4",
+      "url": "https://github.com/soxoj/maigret"
+    }
+  ],
+  "languages": [
+    "Python",
+    "Rust",
+    "Shell",
+    "TypeScript"
+  ]
+}
