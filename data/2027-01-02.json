@@ -1,0 +1,124 @@
+{
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02 09:10:20 CST",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "totalStars": 9612,
+      "todayStars": 1564,
+      "forks": 651,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93106514?s=40&v=4",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "totalStars": 364840,
+      "todayStars": 1051,
+      "forks": 30853,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 3,
+      "repo": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "totalStars": 228359,
+      "todayStars": 909,
+      "forks": 11924,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66118807?s=40&v=4",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "rank": 4,
+      "repo": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "totalStars": 43767,
+      "todayStars": 684,
+      "forks": 3631,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31013580?s=40&v=4",
+      "url": "https://github.com/soxoj/maigret"
+    },
+    {
+      "rank": 5,
+      "repo": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "totalStars": 56473,
+      "todayStars": 444,
+      "forks": 6654,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/178829317?s=40&v=4",
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "rank": 6,
+      "repo": "DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "totalStars": 56715,
+      "todayStars": 397,
+      "forks": 2959,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48634587?s=40&v=4",
+      "url": "https://github.com/DavidHDev/react-bits"
+    },
+    {
+      "rank": 7,
+      "repo": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "totalStars": 28378,
+      "todayStars": 362,
+      "forks": 2228,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28106858?s=40&v=4",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "rank": 8,
+      "repo": "hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "totalStars": 9141,
+      "todayStars": 309,
+      "forks": 620,
+      "avatarUrl": "https://avatars.githubusercontent.com/in/29110?s=40&v=4",
+      "url": "https://github.com/hatchet-dev/hatchet"
+    },
+    {
+      "rank": 9,
+      "repo": "unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "totalStars": 86611,
+      "todayStars": 200,
+      "forks": 8131,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "rank": 10,
+      "repo": "huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "totalStars": 14763,
+      "todayStars": 195,
+      "forks": 1812,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9143109?s=40&v=4",
+      "url": "https://github.com/huggingface/speech-to-speech"
+    }
+  ],
+  "languages": [
+    "Go",
+    "JavaScript",
+    "Python",
+    "Rust",
+    "Shell",
+    "TypeScript"
+  ]
+}
